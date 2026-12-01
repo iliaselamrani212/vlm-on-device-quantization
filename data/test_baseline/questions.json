@@ -1,0 +1,58 @@
+[
+  {
+    "image": "img01.jpg",
+    "categorie": "scene",
+    "question": "I am walking on this sidewalk. Is there an obstacle in front of me? Describe it briefly.",
+    "reponse_ideale": "Yes, a line of orange and white traffic cones connected by a red and white chain.",
+    "mots_cles": ["yes", "cone", "chain"]
+  },
+  {
+    "image": "img02.jpg",
+    "categorie": "document",
+    "question": "What is the total amount on this invoice?",
+    "reponse_ideale": "55.50 EUR",
+    "variantes": ["55.50", "55.5", "55,50"]
+  },
+  {
+    "image": "img02.jpg",
+    "categorie": "document",
+    "question": "What is the date on this invoice?",
+    "reponse_ideale": "March 14, 2025",
+    "variantes": ["14 March 2025", "March 14 2025", "2025-03-14", "14/03/2025"]
+  },
+  {
+    "image": "img03.jpg",
+    "categorie": "ocr",
+    "question": "What is the name of the avenue written on the sign?",
+    "reponse_ideale": "Avenue JM Leborn",
+    "variantes": ["JM Leborn", "J.M. Leborn"]
+  },
+  {
+    "image": "img04.jpg",
+    "categorie": "description",
+    "question": "Describe this image in one sentence.",
+    "reponse_ideale": "A living room with a brown leather sofa against a dark green wall decorated with framed pictures, with plants and a coffee table.",
+    "mots_cles": ["living room", "green", "sofa|couch", "plant", "table", "picture|frame|painting"]
+  },
+  {
+    "image": "img05.jpg",
+    "categorie": "comptage",
+    "question": "How many coins are in this image? Answer with a number only.",
+    "reponse_ideale": "8",
+    "variantes": ["eight"]
+  },
+  {
+    "image": "img06.jpg",
+    "categorie": "description",
+    "question": "Describe this image in one sentence.",
+    "reponse_ideale": "An empty cobblestone street lined with colorful houses and potted plants.",
+    "mots_cles": ["street", "colorful|colourful", "house|building", "plant", "cobblestone|cobbled|paved"]
+  },
+  {
+    "image": "img07.jpg",
+    "categorie": "couleur",
+    "question": "What color is the mug?",
+    "reponse_ideale": "red",
+    "variantes": ["Red"]
+  }
+]
