@@ -1,0 +1,1 @@
+Nos mesures sur RTX 4070 Laptop (BF16, batch 1, 8 questions, 3 répétitions) confirment ce choix : 4,49 Go de poids et 4,96 Go de VRAM au pic, cohérents avec les 4,9 Go annoncés par les auteurs. Le prefill d'environ 1 230 tokens prend 0,54 s, la génération atteint 30,9 tokens/s, et le modèle obtient 6/8 sur notre test préliminaire (erreurs en OCR fin et en comptage).
