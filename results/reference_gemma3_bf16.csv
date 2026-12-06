@@ -1,0 +1,106 @@
+id,image,categorie,question,ideale,reponse,note_auto,note,detail_note,correction_manuelle,tokens_entree,tokens_sortie,ttft_s,tokens_par_s,duree_totale_s
+1,img01.jpg,scene,I am walking on this sidewalk. Is there an obstacle in front of me? Describe it briefly.,"Yes, a line of orange and white traffic cones connected by a red and white chain.","Yes, there is an obstacle in front of you. 
+
+It's a line of orange traffic cones connected by a chain. They are creating a barrier to prevent vehicles from driving onto the sidewalk.",1,1,3/3 mots-clés,,288,42,0.659,3.3,13.268
+2,img02.jpg,document,What is the total amount on this invoice?,55.50 EUR,The total amount on the invoice is 55.50 EUR.,1,1,,,277,16,0.589,3.0,5.515
+3,img02.jpg,document,What is the date on this invoice?,"March 14, 2025","The date on the invoice is March 14, 2025.",1,1,,,276,18,0.774,2.8,6.833
+4,img03.jpg,ocr,What is the name of the avenue written on the sign?,Avenue JM Leborn,The name of the avenue written on the sign is **Avenue JM LEBORN**.,1,1,,,280,19,0.699,3.3,6.21
+5,img04.jpg,description,Describe this image in one sentence.,"A living room with a brown leather sofa against a dark green wall decorated with framed pictures, with plants and a coffee table.","Here’s a one-sentence description of the image:
+
+This stylish living room features a warm, earthy color palette with a deep teal wall, a tan leather sofa, and decorative deer head wall art, complemented by lush greenery and a cozy rug.",1,1,3/6 mots-clés,,275,52,0.642,3.2,16.52
+6,img05.jpg,comptage,How many coins are in this image? Answer with a number only.,8,9,0,0,,,282,2,0.632,3.3,0.938
+7,img06.jpg,description,Describe this image in one sentence.,An empty cobblestone street lined with colorful houses and potted plants.,"Here’s a one-sentence description of the image:
+
+A charming, cobblestone street in Paris is lined with vibrantly colored buildings adorned with flower boxes and street lamps, creating a picturesque and inviting scene.",1,1,3/5 mots-clés,,275,44,0.604,3.3,13.501
+8,img07.jpg,couleur,What color is the mug?,red,The mug in the image is red.,1,1,,,274,9,0.618,3.3,3.027
+9,img08.jpg,document,What is the maximum parking duration written on the sign?,1h30,"Based on the sign, the maximum parking duration is **1h30** (1 hour and 30 minutes).",1,1,,,279,26,0.592,3.3,8.168
+10,img08.jpg,document,On which days does this parking rule apply?,Du lundi au samedi (Monday to Saturday),"Here's the breakdown of the parking rules from the sign:
+
+*   **Monday to Saturday**
+*   **Maximum stay: 1h30 (1.5 hours)**
+*   **Hours: 8h to 19h (8 AM to 7 PM)**
+*   **Not on public holidays**
+
+Let me know if you'd like me to translate any part of the sign!",1,1,,,277,89,0.603,3.3,27.517
+11,img09.jpg,ocr,What is written on the bus shelter?,Ecole Jean Jaures,"The sign on the bus shelter says:
+
+**Ecole Jean Jaures** 
+
+This translates to ""Jean Jaures School"" in English.",1,1,,,276,32,0.617,3.1,10.737
+12,img10.jpg,ocr,What is the name of this bakery?,La Baguette Dorée,"Based on the image, the name of the bakery is **La Baguette Dorée**. 
+
+It also states ""Boulangerie patisserie"" which translates to ""Bakery and pastry shop"" in French.",1,1,,,276,45,0.613,3.0,15.071
+13,img11.jpg,scene,I am walking forward. Is there an obstacle in front of me? Describe it briefly.,"Yes, three orange bollards block the path in front of you, with parked cars on both sides.","Yes, there is an obstacle in front of you. 
+
+It appears to be a row of bright orange traffic bollards (short, cylindrical posts) marking the end of a parking space.",1,1,3/3 mots-clés,,286,40,0.613,3.1,13.168
+14,img11.jpg,comptage,How many orange bollards are in front of me? Answer with a number only.,3,2,0,0,,,285,2,0.648,3.0,0.976
+15,img12.jpg,ocr,What is written on the sign?,artisan boulanger,"Here's what's written on the sign:
+
+**artisan**
+**boulanger** 
+
+It's a sign for an artisan bakery!",1,1,,,275,35,0.622,3.1,11.514
+16,img13.jpg,ocr,What street name is written on the sign?,Rue François Raspail,The street name written on the sign is **36 Rue François RASPPAIL**.,0,0,,,277,19,0.664,3.3,6.124
+17,img13.jpg,ocr,What number is written on the sign?,36,The number written on the sign is 36.,1,1,,,276,12,0.657,3.3,4.019
+18,img13.jpg,scene,In which direction does the arrow on the sign point?,left,The arrow on the sign points to the **left**.,1,1,1/1 mots-clés,,279,12,0.6,3.2,4.038
+19,img14.jpg,couleur,What color is the pedestrian traffic light?,green,The pedestrian traffic light in the image is **green**.,1,1,,,276,12,0.606,3.2,4.078
+20,img14.jpg,scene,"According to the pedestrian light, can I cross the street now?","Yes, the pedestrian light is green.","Based on the image, the pedestrian light is **green**. 
+
+Therefore, according to the light, **you can cross the street now**. 
+
+However, always remember to look both ways to ensure it's safe before crossing!",0,1,0/1 mots-clés,correct : 'you can cross the street now' sans 'yes',281,49,0.649,3.3,15.217
+21,img15.jpg,scene,What does this traffic sign indicate?,A shared path for pedestrians and cyclists.,"Certainly! Let's analyze the traffic sign in the image.
+
+**The sign indicates a designated area for pedestrians and cyclists.** 
+
+Here's a breakdown of the symbols:
+
+*   **The walking person:** Represents pedestrians.
+*   **The cyclist:** Represents cyclists.
+*   **The green curved arrow:** Indicates the direction in which pedestrians and cyclists are permitted to travel.
+
+This type of sign is commonly found in European cities to promote safe and separate routes for pedestrians and cyclists.
+
+Let me know if you'd like to explore any other details about traffic signs!",1,1,2/2 mots-clés,,275,121,0.622,3.2,37.561
+22,img16.jpg,ocr,What is the speed limit shown on the sign? Answer with a number only.,30,30,1,1,,,284,3,0.6,3.2,1.219
+23,img16.jpg,scene,What does the blue sign below the speed limit sign indicate?,A dead end (no through road).,"Certainly! Let's analyze the blue sign below the speed limit sign.
+
+The blue sign with the white ""T"" symbol indicates a **tactile warning**. 
+
+Here's what it means:
+
+*   **Tactile:** It's designed to be felt by visually impaired drivers.
+*   **""T"" Symbol:** The ""T"" represents a traffic island or a raised median. This sign alerts drivers that there's a raised area ahead, which could be a traffic island, a raised central reservation, or a similar feature.
+
+Do you want to know anything more about road signs?",0,0,0/1 mots-clés,,280,126,0.595,3.2,39.714
+24,img17.jpg,ocr,What is written on the white sign below the triangle?,Cédez le passage,"The white sign below the triangle says:
+
+**""CÉDEZ LE PASSAGE""**
+
+This is French for ""Yield"" or ""Give Way"".",1,1,,,279,34,0.603,3.2,10.786
+25,img17.jpg,couleur,What color is the pedestrian traffic light on the left?,green,"Based on the image, the pedestrian traffic light on the left is **green**. It has a walking person symbol illuminated.",1,1,,,279,25,0.597,3.2,8.039
+26,img17.jpg,couleur,What color is the moving van?,white,"Based on the image, the moving van appears to be **blue**. 
+
+It's a bit blurry, but the dominant color is blue, likely a light blue or sky blue.",0,0,,,275,39,0.629,3.2,12.359
+27,img17.jpg,scene,Is there a vehicle moving on the road?,"Yes, a white van is passing.","Yes, there is a vehicle moving on the road. You can see a blurred vehicle in the right side of the image, suggesting it's passing by.",1,1,2/2 mots-clés,,277,33,0.6,3.2,10.523
+28,img17.jpg,description,Describe this image in one sentence.,"A street corner at night with a yield sign, a pedestrian crossing sign, a green pedestrian light and a white van passing.","Here’s a one-sentence description of the image:
+
+The image shows a nighttime street scene in Paris, France, featuring a “Yield” sign, a pedestrian crossing sign, and a street sign in French instructing drivers to yield, with a blurred vehicle passing by in the background.",1,1,4/5 mots-clés,,275,59,0.596,3.2,18.834
+29,img18.jpg,comptage,How many plugs are connected to the power strip? Answer with a number only.,5,6,0,0,,,284,2,0.618,3.0,0.951
+30,img18.jpg,couleur,What color is the light on the power strip switch?,red,The light on the power strip switch is red.,1,1,,,279,11,0.617,3.2,3.768
+31,img18.jpg,scene,Is the power strip switched on?,"Yes, the switch light is on.","Yes, the power strip is switched on. 
+
+The red light on the power strip indicates that it is currently active and supplying power.",1,1,1/1 mots-clés,,275,29,0.608,3.2,9.429
+32,img19.jpg,comptage,How many cups are on the table? Answer with a number only.,4,5,0,0,,,282,2,0.603,3.1,0.922
+33,img19.jpg,description,Describe this image in one sentence.,Four empty paper coffee cups on a round table.,"Here’s a one-sentence description of the image:
+
+The image shows four used coffee cups of varying sizes, all containing remnants of dark brown coffee, sitting on a textured, light brown surface.",1,1,2/3 mots-clés,,275,42,0.632,3.2,13.579
+34,img20.jpg,couleur,What color is the cap?,burgundy,"Based on the image, the cap is a deep, burgundy or maroon color. It has a slightly faded or distressed look, giving it a vintage feel.",1,1,,,274,32,0.612,3.2,10.278
+35,img21.jpg,comptage,How many eggs are in the tray? Answer with a number only.,5,6,0,0,,,282,2,0.635,3.7,0.902
+36,img21.jpg,description,Describe this image in one sentence.,An egg tray with five brown eggs on a white shelf.,"Here’s a one-sentence description of the image:
+
+A cardboard egg carton filled with six brown eggs sits on a light-colored shelf next to a bottle of soda and a blue bag.",1,1,3/3 mots-clés,,275,41,0.603,3.2,13.134
+37,img22.jpg,document,Which Python web framework is listed in this document?,FastAPI,"According to the document, the Python web framework listed is **Flask**. 
+
+It's mentioned under the ""Programmation"" section as: ""Python, SQL, FastAPI, API REST, programmation asynchrone, JavaScript, JSON, ..."".  FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.7+ based on standard Python type hints.",1,0,,"faux positif : répond 'Flask', cite FastAPI ensuite",278,85,0.685,3.2,27.014
+38,img22.jpg,document,What is the name of the Master 2 program listed in this document?,Systèmes Intelligents et Vision,"According to the document, the Master 2 program listed is **Systèmes Intelligents et Vision par Ordinateur** (Intelligent Systems and Vision by Computer).",1,1,,,283,35,0.61,3.2,11.307
