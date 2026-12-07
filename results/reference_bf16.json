@@ -41,7 +41,8 @@
       "tokens_sortie": 14,
       "ttft_s": 0.729,
       "tokens_par_s": 32.5,
-      "duree_totale_s": 1.134
+      "duree_totale_s": 1.134,
+      "identique_f16": 1
     },
     {
       "id": 2,
@@ -56,7 +57,8 @@
       "tokens_sortie": 16,
       "ttft_s": 0.523,
       "tokens_par_s": 35.3,
-      "duree_totale_s": 0.968
+      "duree_totale_s": 0.968,
+      "identique_f16": 1
     },
     {
       "id": 3,
@@ -71,7 +73,8 @@
       "tokens_sortie": 18,
       "ttft_s": 0.498,
       "tokens_par_s": 31.6,
-      "duree_totale_s": 1.04
+      "duree_totale_s": 1.04,
+      "identique_f16": 1
     },
     {
       "id": 4,
@@ -86,7 +89,8 @@
       "tokens_sortie": 18,
       "ttft_s": 0.639,
       "tokens_par_s": 28.9,
-      "duree_totale_s": 1.232
+      "duree_totale_s": 1.232,
+      "identique_f16": 0
     },
     {
       "id": 5,
@@ -101,7 +105,8 @@
       "tokens_sortie": 19,
       "ttft_s": 0.486,
       "tokens_par_s": 31.3,
-      "duree_totale_s": 1.064
+      "duree_totale_s": 1.064,
+      "identique_f16": 0
     },
     {
       "id": 6,
@@ -116,7 +121,8 @@
       "tokens_sortie": 3,
       "ttft_s": 0.645,
       "tokens_par_s": 25.2,
-      "duree_totale_s": 0.728
+      "duree_totale_s": 0.728,
+      "identique_f16": 1
     },
     {
       "id": 7,
@@ -131,7 +137,8 @@
       "tokens_sortie": 13,
       "ttft_s": 0.484,
       "tokens_par_s": 29.2,
-      "duree_totale_s": 0.895
+      "duree_totale_s": 0.895,
+      "identique_f16": 1
     },
     {
       "id": 8,
@@ -146,7 +153,8 @@
       "tokens_sortie": 7,
       "ttft_s": 0.485,
       "tokens_par_s": 30.8,
-      "duree_totale_s": 0.682
+      "duree_totale_s": 0.682,
+      "identique_f16": 1
     },
     {
       "id": 9,
@@ -161,7 +169,8 @@
       "tokens_sortie": 17,
       "ttft_s": 0.483,
       "tokens_par_s": 29.3,
-      "duree_totale_s": 1.029
+      "duree_totale_s": 1.029,
+      "identique_f16": 0
     },
     {
       "id": 10,
@@ -176,7 +185,8 @@
       "tokens_sortie": 8,
       "ttft_s": 0.484,
       "tokens_par_s": 26.5,
-      "duree_totale_s": 0.75
+      "duree_totale_s": 0.75,
+      "identique_f16": 0
     },
     {
       "id": 11,
@@ -191,7 +201,8 @@
       "tokens_sortie": 18,
       "ttft_s": 0.483,
       "tokens_par_s": 29.8,
-      "duree_totale_s": 1.053
+      "duree_totale_s": 1.053,
+      "identique_f16": 0
     },
     {
       "id": 12,
@@ -206,7 +217,8 @@
       "tokens_sortie": 14,
       "ttft_s": 0.49,
       "tokens_par_s": 30.5,
-      "duree_totale_s": 0.914
+      "duree_totale_s": 0.914,
+      "identique_f16": 1
     },
     {
       "id": 13,
@@ -221,7 +233,8 @@
       "tokens_sortie": 12,
       "ttft_s": 0.505,
       "tokens_par_s": 30.6,
-      "duree_totale_s": 0.862
+      "duree_totale_s": 0.862,
+      "identique_f16": 1
     },
     {
       "id": 14,
@@ -236,7 +249,8 @@
       "tokens_sortie": 3,
       "ttft_s": 0.499,
       "tokens_par_s": 27.4,
-      "duree_totale_s": 0.576
+      "duree_totale_s": 0.576,
+      "identique_f16": 0
     },
     {
       "id": 15,
@@ -251,7 +265,8 @@
       "tokens_sortie": 17,
       "ttft_s": 0.501,
       "tokens_par_s": 31.3,
-      "duree_totale_s": 1.013
+      "duree_totale_s": 1.013,
+      "identique_f16": 1
     },
     {
       "id": 16,
@@ -266,7 +281,8 @@
       "tokens_sortie": 20,
       "ttft_s": 0.48,
       "tokens_par_s": 30.2,
-      "duree_totale_s": 1.113
+      "duree_totale_s": 1.113,
+      "identique_f16": 0
     },
     {
       "id": 17,
@@ -281,7 +297,8 @@
       "tokens_sortie": 12,
       "ttft_s": 0.482,
       "tokens_par_s": 30.7,
-      "duree_totale_s": 0.843
+      "duree_totale_s": 0.843,
+      "identique_f16": 1
     },
     {
       "id": 18,
@@ -296,7 +313,8 @@
       "tokens_sortie": 11,
       "ttft_s": 0.478,
       "tokens_par_s": 29.9,
-      "duree_totale_s": 0.811
+      "duree_totale_s": 0.811,
+      "identique_f16": 1
     },
     {
       "id": 19,
@@ -311,7 +329,8 @@
       "tokens_sortie": 8,
       "ttft_s": 0.48,
       "tokens_par_s": 30.1,
-      "duree_totale_s": 0.715
+      "duree_totale_s": 0.715,
+      "identique_f16": 1
     },
     {
       "id": 20,
@@ -326,7 +345,8 @@
       "tokens_sortie": 10,
       "ttft_s": 0.478,
       "tokens_par_s": 29.9,
-      "duree_totale_s": 0.78
+      "duree_totale_s": 0.78,
+      "identique_f16": 0
     },
     {
       "id": 21,
@@ -341,7 +361,8 @@
       "tokens_sortie": 15,
       "ttft_s": 0.48,
       "tokens_par_s": 30.4,
-      "duree_totale_s": 0.943
+      "duree_totale_s": 0.943,
+      "identique_f16": 0
     },
     {
       "id": 22,
@@ -356,7 +377,8 @@
       "tokens_sortie": 4,
       "ttft_s": 0.483,
       "tokens_par_s": 30.1,
-      "duree_totale_s": 0.584
+      "duree_totale_s": 0.584,
+      "identique_f16": 1
     },
     {
       "id": 23,
@@ -371,7 +393,8 @@
       "tokens_sortie": 32,
       "ttft_s": 0.482,
       "tokens_par_s": 30.9,
-      "duree_totale_s": 1.487
+      "duree_totale_s": 1.487,
+      "identique_f16": 0
     },
     {
       "id": 24,
@@ -386,7 +409,8 @@
       "tokens_sortie": 24,
       "ttft_s": 0.483,
       "tokens_par_s": 33.3,
-      "duree_totale_s": 1.173
+      "duree_totale_s": 1.173,
+      "identique_f16": 1
     },
     {
       "id": 25,
@@ -401,7 +425,8 @@
       "tokens_sortie": 11,
       "ttft_s": 0.492,
       "tokens_par_s": 32.0,
-      "duree_totale_s": 0.807
+      "duree_totale_s": 0.807,
+      "identique_f16": 1
     },
     {
       "id": 26,
@@ -416,7 +441,8 @@
       "tokens_sortie": 2,
       "ttft_s": 0.488,
       "tokens_par_s": 33.2,
-      "duree_totale_s": 0.522
+      "duree_totale_s": 0.522,
+      "identique_f16": 1
     },
     {
       "id": 27,
@@ -431,7 +457,8 @@
       "tokens_sortie": 13,
       "ttft_s": 0.484,
       "tokens_par_s": 31.1,
-      "duree_totale_s": 0.87
+      "duree_totale_s": 0.87,
+      "identique_f16": 1
     },
     {
       "id": 28,
@@ -446,7 +473,8 @@
       "tokens_sortie": 34,
       "ttft_s": 0.489,
       "tokens_par_s": 32.1,
-      "duree_totale_s": 1.518
+      "duree_totale_s": 1.518,
+      "identique_f16": 0
     },
     {
       "id": 29,
@@ -461,7 +489,8 @@
       "tokens_sortie": 4,
       "ttft_s": 0.49,
       "tokens_par_s": 32.1,
-      "duree_totale_s": 0.586
+      "duree_totale_s": 0.586,
+      "identique_f16": 1
     },
     {
       "id": 30,
@@ -476,7 +505,8 @@
       "tokens_sortie": 11,
       "ttft_s": 0.485,
       "tokens_par_s": 31.6,
-      "duree_totale_s": 0.803
+      "duree_totale_s": 0.803,
+      "identique_f16": 1
     },
     {
       "id": 31,
@@ -491,7 +521,8 @@
       "tokens_sortie": 19,
       "ttft_s": 0.484,
       "tokens_par_s": 31.0,
-      "duree_totale_s": 1.063
+      "duree_totale_s": 1.063,
+      "identique_f16": 0
     },
     {
       "id": 32,
@@ -506,7 +537,8 @@
       "tokens_sortie": 4,
       "ttft_s": 0.486,
       "tokens_par_s": 30.4,
-      "duree_totale_s": 0.588
+      "duree_totale_s": 0.588,
+      "identique_f16": 1
     },
     {
       "id": 33,
@@ -521,7 +553,8 @@
       "tokens_sortie": 15,
       "ttft_s": 0.482,
       "tokens_par_s": 30.8,
-      "duree_totale_s": 0.937
+      "duree_totale_s": 0.937,
+      "identique_f16": 0
     },
     {
       "id": 34,
@@ -536,7 +569,8 @@
       "tokens_sortie": 9,
       "ttft_s": 0.492,
       "tokens_par_s": 31.4,
-      "duree_totale_s": 0.748
+      "duree_totale_s": 0.748,
+      "identique_f16": 1
     },
     {
       "id": 35,
@@ -551,7 +585,8 @@
       "tokens_sortie": 5,
       "ttft_s": 0.491,
       "tokens_par_s": 32.7,
-      "duree_totale_s": 0.618
+      "duree_totale_s": 0.618,
+      "identique_f16": 1
     },
     {
       "id": 36,
@@ -566,7 +601,8 @@
       "tokens_sortie": 13,
       "ttft_s": 0.484,
       "tokens_par_s": 32.6,
-      "duree_totale_s": 0.853
+      "duree_totale_s": 0.853,
+      "identique_f16": 0
     },
     {
       "id": 37,
@@ -581,7 +617,8 @@
       "tokens_sortie": 2,
       "ttft_s": 0.499,
       "tokens_par_s": 18.2,
-      "duree_totale_s": 0.549
+      "duree_totale_s": 0.549,
+      "identique_f16": 0
     },
     {
       "id": 38,
@@ -596,7 +633,10 @@
       "tokens_sortie": 22,
       "ttft_s": 0.507,
       "tokens_par_s": 29.9,
-      "duree_totale_s": 1.211
+      "duree_totale_s": 1.211,
+      "identique_f16": 0
     }
-  ]
+  ],
+  "identiques_f16": "22/38",
+  "regle_notation": "v2 : question 20 accepte 'yes|can cross|safe to cross|you can'"
 }
